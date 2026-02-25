@@ -1,0 +1,15 @@
+[28-Jan-2026 16:51:24 UTC] POST request received: Array
+(
+    [unlock_token] => f9b7187d9876f35210fc2c2018bb0a36
+    [unlock_content] => 
+)
+
+[28-Jan-2026 16:51:24 UTC] Unlock content button clicked
+[28-Jan-2026 16:51:24 UTC] Token validated, setting session
+[28-Jan-2026 16:51:24 UTC] Session set - unlocked: 1, time: 1769619084
+[28-Jan-2026 16:51:27 UTC] POST request received: Array
+(
+    [reset_access] => 
+)
+
+[28-Jan-2026 16:51:27 UTC] Reset access requested
